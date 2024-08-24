@@ -1,5 +1,5 @@
 
-![QQ_1724502153299](https://github.com/user-attachments/assets/58830f9b-759e-492c-a047-adea51edb217)
+<img width="1013" alt="image" src="https://github.com/user-attachments/assets/572aaef7-fe1e-4be6-9311-811deae9790a">
 
 # How to do this
 First of all, Regional prompting is depend on these three new nodes by sd-ppp.
