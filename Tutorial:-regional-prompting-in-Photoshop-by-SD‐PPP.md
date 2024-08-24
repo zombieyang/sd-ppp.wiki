@@ -18,7 +18,7 @@ so you can transfer the text layer as prompt, and transfer the linked layer of t
 
 <img src="https://github.com/user-attachments/assets/5c2b448e-2218-4715-ae2e-8f464fb6939a" width=800 />
 
-3. link the mask layer to corresponding text layers.
+3. link the mask layer with prompting text layers.
 
 <img src="https://github.com/user-attachments/assets/0dfc0a23-5fbc-4d0c-afad-2e1244eebec6" width=300 />
 
