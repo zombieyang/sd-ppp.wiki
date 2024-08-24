@@ -1,3 +1,6 @@
+
+![QQ_1724502153299](https://github.com/user-attachments/assets/58830f9b-759e-492c-a047-adea51edb217)
+
 # How to do this
 First of all, Regional prompting is depend on these three new nodes by sd-ppp.
 
