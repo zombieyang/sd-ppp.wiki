@@ -8,7 +8,7 @@ First of all, Regional prompting is depend on these three new nodes by sd-ppp.
 <img src="https://github.com/user-attachments/assets/a437393b-2293-4b85-9f74-97ee31718367" width=400 />
 <img src="https://github.com/user-attachments/assets/eebb1c16-6b03-4785-b089-e1d85bdb56bb" width=400 />
 
-so you can transfer the text in Photoshop text Layer, and transfer the mask from a linked layer represents the area.
+so you can transfer the text layer as prompt, and transfer the linked layer of the text to represents the area.
 
 1. Write 1 basic prompt and 3 regional prompts with the Photoshop text tool.
 
