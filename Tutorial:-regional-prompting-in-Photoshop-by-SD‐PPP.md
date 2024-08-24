@@ -1,7 +1,4 @@
-# ComfyUI | regional prompting in Photoshop by SD-PPP
-
-
-## How to do this
+# How to do this
 First of all, Regional prompting is depend on these three new nodes by sd-ppp.
 ![image](https://github.com/user-attachments/assets/7f58efdc-5681-4c1b-9dd3-95fdad3025d4)
 ![image](https://github.com/user-attachments/assets/a437393b-2293-4b85-9f74-97ee31718367)
