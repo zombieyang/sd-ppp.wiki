@@ -1,5 +1,7 @@
 
-<img width="1013" alt="image" src="https://github.com/user-attachments/assets/572aaef7-fe1e-4be6-9311-811deae9790a">
+<img width="988" alt="image" src="https://github.com/user-attachments/assets/572aaef7-fe1e-4be6-9311-811deae9790a">
+<img width="988" alt="image" src="https://github.com/user-attachments/assets/2dac7f73-7e31-4450-9357-46500098c374">
+<img width="988" alt="image" src="https://github.com/user-attachments/assets/49bb088f-fdea-4700-8a13-439b101f86b6">
 
 # How to do this
 First of all, Regional prompting is depend on these three new nodes by sd-ppp.
