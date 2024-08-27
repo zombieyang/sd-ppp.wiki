@@ -3,6 +3,8 @@
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/2dac7f73-7e31-4450-9357-46500098c374">
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/49bb088f-fdea-4700-8a13-439b101f86b6">
 
+[workflow and psd](https://discord.com/channels/983223079226470410/1277933174046855282/1277933174046855282)
+
 # How to do this
 
 ### description
