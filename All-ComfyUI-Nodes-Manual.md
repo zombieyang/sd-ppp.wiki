@@ -1,7 +1,7 @@
-> latest updated in 1.3.0. If any info is out of date please submit a [issue](https://github.com/zombieyang/sd-ppp/issues)
+> latest updated in 1.4.0. If any info is out of date please submit a [issue](https://github.com/zombieyang/sd-ppp/issues)
 
 ## All SD-PPP related node
-All the node by SD-PPP has two state in Photoshop connected and disconnected
+All the node by SD-PPP has two state when Photoshop connected and disconnected
 
 ####  Disconnected state
 <img src="https://github.com/user-attachments/assets/5acf967c-c580-4f8e-87a5-14950cafaa97" width=400 />
@@ -13,17 +13,18 @@ All the node by SD-PPP has two state in Photoshop connected and disconnected
 
 * The Page ID will show here. The ID is used to identify the line in the Photoshop plugin panel
 
-<img src="https://github.com/user-attachments/assets/33de4782-a37b-464c-b87f-cebca89a4d4a" width=400 />
+<img src="https://github.com/user-attachments/assets/1e61ac19-184f-4d2b-bf46-18dc41ee9037" width=400 />
 
 ------
 
 ## Get Image From Photoshop
-<img src="https://github.com/user-attachments/assets/e968c443-968f-40c8-91bc-d85692946505" width=400 />
+<img src="https://github.com/user-attachments/assets/198cd36c-0af7-43ec-9458-822f33090077" width=400 />
 
 #### input 
-* `document`: select the Photoshop document (Untitled-1.psd etc.) for getting via this widget or a link by DOCUMENT output.
-* `layer_or_group`: select the Photoshop layer via this widget or a link by LAYER output.
-* `bound`: select the image boundary for getting via this widget or a link by BOUNDARY output.
+* `layer_or_group`: select the Photoshop layer. By the widget or a link by LAYER output.
+* `document`: select the Photoshop document (Untitled-1.psd etc.). By the widget or the LAYER output.
+* `bound`: select the canvas boundary for getting image. By a link by BOUNDARY output.
+* `selection_only`: whether only the selection area should be return or not. (etc. lasso tool)
 
 #### output
 * `rgb_out`: the image got from PS without alpha. Link it to vae encode.
@@ -34,7 +35,7 @@ All the node by SD-PPP has two state in Photoshop connected and disconnected
 * layer not found
 
 ## Send images to Photoshop
-<img src="https://github.com/user-attachments/assets/b4dcadb7-9408-45cf-bc03-98f959b6b5a6" width=400 />
+<img src="https://github.com/user-attachments/assets/84505809-4592-4334-af4e-f8aef4c861ac" width=400 />
 
 #### input 
 * `image`: The input image. It could be a batch of image.
@@ -80,22 +81,32 @@ All the node by SD-PPP has two state in Photoshop connected and disconnected
 * `layer_info`: the LAYER_INFO data that you can link to ParseLayerInfo
 
 ### Get Layers In Group
-<img src="https://github.com/user-attachments/assets/fdd1dcd3-f39d-4eef-8924-0ea8f66e5d02" width=400 />
+<img src="https://github.com/user-attachments/assets/7b31b919-e7b6-43a2-93ac-a5ffaa4f682b" width=400 />
 
 > current version(1.3.0) only the first matched layer would be returned.
 #### input
 * `layer_or_group`: the LAYER data that link by other SD-PPP node
+* `select`: choose to only return the specific type of layer. 
+  * `first`: the first one
+  * `text`: only text layer
+  * `image`: only image layer
+  * `all`: all the layer
 #### output
 * `layer_or_group`: the LAYER data that you can link to other SD-PPP node
 * `layer_bound`: the BOUNDARY data that you can link to other SD-PPP node
 * `layer_info`: the LAYER_INFO data that you can link to ParseLayerInfo
 
 ### Get Linked Layers
-<img src="https://github.com/user-attachments/assets/9a1b7077-39e8-4a79-b287-51a125709dc7" width=400 />
+<img src="https://github.com/user-attachments/assets/39dc61aa-d1a0-4c8b-a0a1-e188651bc38e" width=400 />
 
 > current version(1.3.0) only the first matched layer would be returned.
 #### input
 * `layer_or_group`: the LAYER data that link by other SD-PPP node
+* `select`: choose to only return the specific type of layer. 
+  * `first`: the first one
+  * `text`: only text layer
+  * `image`: only image layer
+  * `all`: all the layer
 #### output
 * `layer_or_group`: the LAYER data that you can link to other SD-PPP node
 * `layer_bound`: the BOUNDARY data that you can link to other SD-PPP node
