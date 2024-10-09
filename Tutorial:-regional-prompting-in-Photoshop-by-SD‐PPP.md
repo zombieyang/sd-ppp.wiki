@@ -1,3 +1,7 @@
+This wiki is old, you can refer to the latest workflow: [>openart.ai](https://openart.ai/workflows/tiger_vicious_50/photoshop-regional-prompt/R2RIyZxRw91KFEpN9MnI)
+
+
+------
 
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/572aaef7-fe1e-4be6-9311-811deae9790a">
 <img width="988" alt="image" src="https://github.com/user-attachments/assets/2dac7f73-7e31-4450-9357-46500098c374">
