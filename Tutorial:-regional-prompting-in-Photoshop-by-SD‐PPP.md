@@ -1,13 +1,16 @@
 This wiki is old, you can refer to the latest workflow: [>openart.ai](https://openart.ai/workflows/tiger_vicious_50/photoshop-regional-prompt/R2RIyZxRw91KFEpN9MnI)
 
+But you can still read as a reference
 
 ------
 This wiki is old, you can refer to the latest workflow: [>openart.ai](https://openart.ai/workflows/tiger_vicious_50/photoshop-regional-prompt/R2RIyZxRw91KFEpN9MnI)
 
+But you can still read as a reference
 
 ------
 This wiki is old, you can refer to the latest workflow: [>openart.ai](https://openart.ai/workflows/tiger_vicious_50/photoshop-regional-prompt/R2RIyZxRw91KFEpN9MnI)
 
+But you can still read as a reference
 
 ------
 
