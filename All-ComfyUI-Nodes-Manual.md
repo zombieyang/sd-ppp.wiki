@@ -48,6 +48,10 @@ All the node by SD-PPP has two state when Photoshop connected and disconnected
 ## Get Selection 
 ![image](https://github.com/user-attachments/assets/a4c647cd-2aad-4046-81d8-9e78e14d55c2)
 
+#### input 
+* `document`: select the Photoshop document (Untitled-1.psd etc.). By the widget or the LAYER output.
+* `bound`: select the canvas boundary for getting image. By a link by BOUNDARY output.
+
 #### output
 * `mask` the ComfyUI MASK representing the selection area. If no selection, return the entire canvas area.
 
