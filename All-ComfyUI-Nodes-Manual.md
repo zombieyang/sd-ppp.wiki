@@ -18,7 +18,7 @@ All the node by SD-PPP has two state when Photoshop connected and disconnected
 ------
 
 ## Get Image From Photoshop
-<img src="https://github.com/user-attachments/assets/198cd36c-0af7-43ec-9458-822f33090077" width=400 />
+![image](https://github.com/user-attachments/assets/988489fc-ed59-421a-9eb6-3d7f4a8f44a4)
 
 #### input 
 * `layer_or_group`: select the Photoshop layer. By the widget or a link by LAYER output.
@@ -46,6 +46,7 @@ All the node by SD-PPP has two state when Photoshop connected and disconnected
 * layer not found
 
 ## Get Selection 
+![image](https://github.com/user-attachments/assets/a4c647cd-2aad-4046-81d8-9e78e14d55c2)
 
 #### output
 * `mask` the ComfyUI MASK representing the selection area. If no selection, return the entire canvas area.
