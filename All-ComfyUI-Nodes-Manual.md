@@ -24,7 +24,6 @@ All the node by SD-PPP has two state when Photoshop connected and disconnected
 * `layer_or_group`: select the Photoshop layer. By the widget or a link by LAYER output.
 * `document`: select the Photoshop document (Untitled-1.psd etc.). By the widget or the LAYER output.
 * `bound`: select the canvas boundary for getting image. By a link by BOUNDARY output.
-* `selection_only`: whether only the selection area should be return or not. (etc. lasso tool)
 
 #### output
 * `rgb_out`: the image got from PS without alpha. Link it to vae encode.
@@ -45,6 +44,11 @@ All the node by SD-PPP has two state when Photoshop connected and disconnected
 
 #### potential error
 * layer not found
+
+## Get Selection 
+
+#### output
+* `mask` the ComfyUI MASK representing the selection area. If no selection, return the entire canvas area.
 
 ## Get Text From Photoshop
 <img src="https://github.com/user-attachments/assets/3b617c6c-de0f-4a99-8e78-51d10f240f90" width=400 />
