@@ -22,6 +22,7 @@ In contrast, you can force hide a node by adding the '.' character before the no
 
 ### Sorting
 The sorting is based on the node's name. Following the alphabet order. Just like the files in your computer.
+
 The most classic case is when you have nodes named `9. foo` and `10. bar`, the `10. bar` will be sorted before `9. foo`.
 So you had better name the `9. foo` as `09. foo`.
 
