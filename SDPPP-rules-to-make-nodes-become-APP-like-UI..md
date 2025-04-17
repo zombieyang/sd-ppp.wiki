@@ -1,4 +1,4 @@
-# SDPPP rules
+# SDPPP Naming rules
 
 ![image](https://github.com/user-attachments/assets/77c24ecd-55e3-4e78-bbb6-2542e524ff1e)
 # 1. Some nodes are built-in supported
@@ -27,7 +27,7 @@ The sorting is based on the node's name. Following the alphabet order. Just like
 The most classic case is when you have nodes named `9. foo` and `10. bar`, the `10. bar` will be sorted before `9. foo`.
 So you had better name the `9. foo` as `09. foo`.
 
-# Widgets
+# 5. Widgets
 Currently, all widgets will be shown when a node is shown. The only way to define it, is to define a rule in `javascript/sdppp_custom.js`. It will making the nodes become built-in supported nodes.
 
 More way is in consideration. You can make suggestions to me.
